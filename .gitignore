@@ -1,0 +1,12 @@
+bin/
+obj/
+.vs/
+qa/
+*.exe
+*.pdb
+*.user
+*.suo
+*.log
+*.tmp
+profiles.txt
+ProfileTest-*/
